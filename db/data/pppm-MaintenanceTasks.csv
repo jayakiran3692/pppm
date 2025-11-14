@@ -1,0 +1,4 @@
+TaskID,to_Item_ItemID,TaskText,PlannedStart,PlannedEnd,Status
+TSK-9001-A,MN-9001-10,Replace mechanical seal,2025-11-02,2025-11-02,Planned
+TSK-9002-A,MN-9002-10,Tighten base bolts and relevel,2025-11-03,2025-11-03,Planned
+TSK-9003-A,MN-9003-10,Align and tension belt,2025-11-04,2025-11-04,Planned

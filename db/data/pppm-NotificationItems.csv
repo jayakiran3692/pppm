@@ -1,0 +1,4 @@
+ItemID,to_Notification_NotifID,DamageCode,Cause,Description
+MN-9001-10,MN-9001,SEAL,Wear,Mechanical seal worn out
+MN-9002-10,MN-9002,VIBE,Loose Base,Excess vibration due to loose bolts
+MN-9003-10,MN-9003,BELT,Misalign,Belt tracking off

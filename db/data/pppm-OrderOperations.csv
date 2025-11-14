@@ -1,0 +1,5 @@
+OpID,to_Order_OrderID,SeqNo,WorkCenter_WorkCenterID,StdTimeMin,Status
+OP-1001-10,PO-1001,10,WC10,45.00,Released
+OP-1001-20,PO-1001,20,WC30,30.00,Released
+OP-1002-10,PO-1002,10,WC20,60.00,Planned
+OP-1003-10,PO-1003,10,WC30,25.00,Released

@@ -1,0 +1,4 @@
+NotifID,NotifDate,Priority,Equip_EquipID,FuncLoc_FuncLocID,ShortText,Status,ReportedBy
+MN-9001,2025-11-01,High,EQ-0001,FL-100-AREA1,Leak at pump seal,New,Ravi
+MN-9002,2025-11-02,Medium,EQ-0002,FL-200-AREA2,Abnormal vibration,InProcess,Meera
+MN-9003,2025-11-03,Low,EQ-0003,FL-200-AREA2,Belt misalignment,New,John
